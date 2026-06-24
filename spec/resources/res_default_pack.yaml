@@ -1,0 +1,15 @@
+id: res_default_pack
+type: resource_manifest
+display_name: 默认资源包
+tags: [default]
+
+text:
+  long: >
+    项目默认使用的基础资源映射集合。
+  flavor: >
+    一切表现层资源的起点。
+
+mappings:
+  portrait_female_01: assets/portraits/char_alina.png
+  chibi_female_01: assets/battle/chibi_female_01.png
+  icon_iron_sword: assets/icons/iron_sword.png

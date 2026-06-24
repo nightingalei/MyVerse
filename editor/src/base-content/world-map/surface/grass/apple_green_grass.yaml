@@ -1,0 +1,12 @@
+id: apple_green_grass
+label: 苹果绿草地
+family: 世界苹果绿草地
+items:
+  - id: world_surface_apple_green_grass
+    label: 苹果绿草地
+    family: 世界苹果绿草地
+    files:
+      - apple_green_grass_r00_c00.png
+      - apple_green_grass_r00_c01.png
+      - apple_green_grass_r00_c02.png
+      - apple_green_grass_r00_c03.png

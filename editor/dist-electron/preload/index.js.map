@@ -1,0 +1,1 @@
+{"version":3,"file":"index.js","sourceRoot":"","sources":["../../src/preload/index.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,aAAa,EAAE,MAAM,UAAU,CAAC;AAEzC,MAAM,SAAS,GAAG;IAChB,IAAI;QACF,OAAO,8BAA8B,CAAC;IACxC,CAAC;IACD,QAAQ;QACN,OAAO,OAAO,CAAC,QAAQ,CAAC;IAC1B,CAAC;CACF,CAAC;AAEF,aAAa,CAAC,iBAAiB,CAAC,eAAe,EAAE,SAAS,CAAC,CAAC"}

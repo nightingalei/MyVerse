@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myverse"
+version = "0.1.0"
+description = "MyVerse v0.1 example scaffold"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+  "typer>=0.12",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "python-frontmatter>=1.0"
+]
+
+[project.optional-dependencies]
+tools = [
+  "Pillow>=10.0"
+]
+
+[project.scripts]
+myverse = "myverse.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

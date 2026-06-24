@@ -1,0 +1,12 @@
+id: light_grass
+label: 浅草地
+family: 世界浅草地
+items:
+  - id: world_surface_light_grass
+    label: 浅草地
+    family: 世界浅草地
+    files:
+      - grass_style_1_r00_c00.png
+      - grass_style_1_r00_c01.png
+      - grass_style_1_r00_c02.png
+      - grass_style_1_r00_c03.png
